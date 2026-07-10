@@ -1,0 +1,1 @@
+{:deployment/id "ameno-app-aozora" :deployment/target :app-aozora :deployment/mode :external-actor-repository :deployment/actor-did "did:web:ameno.etzhayyim.com" :deployment/manifest-path "actor-manifest.jsonld" :deployment/capability-allowlist [:wasm.resolve :wasm.verify :wasm.run] :deployment/approval-required true}
