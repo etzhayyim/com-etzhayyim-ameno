@@ -1,0 +1,6 @@
+{:repo/id "kotoba-lang/actor-ameno"
+ :repo/aliases ["etzhayyim/com-etzhayyim-ameno"]
+ :repo/role :governed-executable-actor
+ :repo/execution :on-demand
+ :repo/application "kotoba-lang/ameno"
+ :repo/boundary "Browser-local resolution, integrity verification, inference, and WASM execution; no Tamaki world-model authority or ungated external effects."}
