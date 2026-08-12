@@ -13,8 +13,10 @@ import {
 } from "../src/inference/wasm-actor-loader.ts";
 
 // Fixtures committed by ADR-2606014500 — the real tsumugi WASM actor + its DID doc.
+// Keep the content-addressed fixture inside this repository so the actor's
+// verification suite is valid from a standalone checkout.
 const DIR = dirname(fileURLToPath(import.meta.url));
-const LOADER = join(DIR, "../../tsumugi/wasm/loader");
+const LOADER = join(DIR, "fixtures/tsumugi");
 const DID_DOC = JSON.parse(readFileSync(join(LOADER, "tsumugi.did.json"), "utf8"));
 const WASM = readFileSync(join(LOADER, "tsumugi-core.wasm"));
 const DID = "did:web:etzhayyim.com:actor:tsumugi";
